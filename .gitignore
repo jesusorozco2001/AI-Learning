@@ -17,3 +17,12 @@ venv/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Generated analysis outputs
+02-data-analysis/datos_invalidos.csv
+02-data-analysis/informe_edificios.csv
+02-data-analysis/resumen_ejecutivo.txt
+02-data-analysis/resumen_zonas.csv
+
+# Temporary test notebook
+02-data-analysis/test.ipynb
