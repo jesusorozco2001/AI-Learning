@@ -1,0 +1,10 @@
+
+edificio,zona,consumo_kwh
+Edificio A,Norte,600
+Edificio B,Sur,950
+Edificio C,Norte,1300
+Edificio D,Sur,750
+Edificio E,Norte,850
+Edificio F,Sur,-100
+Edificio G,Norte,abc
+Edificio H,Sur,
