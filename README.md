@@ -1,3 +1,4 @@
+
 # AI Learning
 
 Personal learning path to develop practical skills in:
@@ -16,9 +17,24 @@ Develop practical AI skills that can be applied to engineering, energy and busin
 ## Progress
 
 - [x] Environment setup
-- [ ] Python
-- [ ] Data Analysis
-- [ ] Machine Learning
+- [x] Python
+- [x] Data Analysis
+- [x] Machine Learning
 - [ ] Generative AI
 - [ ] Automation
 - [ ] AI + Energy
+
+## Machine Learning
+
+Completed topics:
+
+- Data preparation and preprocessing
+- Linear and polynomial regression
+- Regularization
+- Classification
+- Feature engineering
+- Time series analysis
+- Unsupervised learning: K-Means, Hierarchical Clustering, DBSCAN and PCA
+- Anomaly detection: Isolation Forest and LOF
+- Hyperparameter tuning: GridSearchCV and RandomizedSearchCV
+- Model evaluation, cross-validation and interpretation
