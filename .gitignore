@@ -13,6 +13,7 @@ venv/
 # Environment variables and secrets
 .env
 .env.*
+!.env.example
 
 # Operating system files
 .DS_Store
@@ -26,3 +27,10 @@ Thumbs.db
 
 # Temporary test notebook
 02-data-analysis/test.ipynb
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Generated results
+extracted_data.json

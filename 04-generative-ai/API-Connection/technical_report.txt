@@ -1,0 +1,60 @@
+# TECHNICAL INSPECTION REPORT
+
+**Report ID:** WO-2026-1148  
+**Asset:** Wind Turbine R80711  
+**Location:** Wind Farm North Sector  
+**Inspection date:** 25 November 2026  
+**Inspection type:** Corrective maintenance inspection  
+**Component:** Generator and cooling system  
+**Technician:** Maintenance Team B
+
+## 1. Description of the incident
+
+During routine condition monitoring, an abnormal increase in generator temperature was detected on wind turbine R80711.
+
+At 10:35, the generator winding temperature reached 95 °C, while the normal operating temperature under comparable load conditions is typically between 65 °C and 80 °C.
+
+The temperature alarm threshold configured in the turbine control system is 90 °C. The alarm was activated and recorded by the SCADA system.
+
+At the time of the alarm, the turbine was operating at approximately 1,850 kW, with an ambient temperature of 8 °C and a wind speed of 10.2 m/s.
+
+## 2. Inspection findings
+
+The maintenance team performed a visual inspection of the generator and its cooling system.
+
+The following observations were recorded:
+
+- The generator cooling air inlet temperature was 8 °C.
+- The cooling air outlet temperature was 31 °C.
+- A moderate accumulation of dust was observed around the cooling air intake filters.
+- No visible damage was detected on the external cooling ducts.
+- The cooling fan was operational during the inspection.
+- No abnormal mechanical noise or vibration was reported during the inspection.
+
+The cooling system airflow was not measured, and no internal inspection of the generator windings was performed.
+
+## 3. Historical data
+
+SCADA records showed that the generator winding temperature had remained between 72 °C and 79 °C during the previous seven days under comparable operating conditions.
+
+The temperature increase was first detected approximately 40 minutes before the alarm activation.
+
+No previous high-temperature alarms had been recorded for this component during the last 30 days.
+
+## 4. Preliminary assessment
+
+The observed temperature increase may be associated with reduced cooling performance.
+
+The dust accumulation around the cooling air intake filters could contribute to restricted airflow. However, the available inspection data are insufficient to confirm this as the root cause.
+
+Further investigation is required to determine whether the issue originates from the cooling system, generator operation or another internal component.
+
+## 5. Recommended actions
+
+1. Clean the cooling air intake filters.
+2. Inspect the cooling fan and verify its operating condition.
+3. Measure the cooling system airflow.
+4. Monitor generator winding temperature after maintenance.
+5. Perform an additional electrical inspection if the temperature remains above the normal operating range.
+
+**Report status:** Preliminary assessment. Root cause not confirmed.
