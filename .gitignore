@@ -1,36 +1,63 @@
 
-# Python cache files
-__pycache__/
-*.pyc
+# ==========================================
+# Python
+# ==========================================
 
-# Jupyter temporary files
-.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.pyd
 
 # Virtual environments
 .venv/
 venv/
+env/
 
+# Jupyter
+.ipynb_checkpoints/
+
+# ==========================================
 # Environment variables and secrets
+# ==========================================
+
 .env
 .env.*
 !.env.example
 
+# ==========================================
+# Databases and generated files
+# ==========================================
+
+# Chroma databases
+chroma_db/
+**/chroma_db/**
+
+# Generated analysis outputs
+extracted_data.json
+**/extracted_data.json
+
+# ==========================================
 # Operating system files
+# ==========================================
+
 .DS_Store
 Thumbs.db
 
-# Generated analysis outputs
+# ==========================================
+# Data analysis project
+# ==========================================
+
 02-data-analysis/datos_invalidos.csv
 02-data-analysis/informe_edificios.csv
 02-data-analysis/resumen_ejecutivo.txt
 02-data-analysis/resumen_zonas.csv
-
-# Temporary test notebook
 02-data-analysis/test.ipynb
 
-# Python
-__pycache__/
-*.py[cod]
+# RAG project - Chroma databases
+/04-generative-ai/RAG/chroma_db/
+/04-generative-ai/RAG/project/chroma_db/
+# Chroma databases
+04-generative-ai/RAG/chroma_db/
+04-generative-ai/RAG/project/chroma_db/
 
-# Generated results
-extracted_data.json
+# External RAG documents
+/04-generative-ai/RAG/project/documents/*.pdf
